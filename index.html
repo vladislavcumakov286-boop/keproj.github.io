@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" type="image/png" href="logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Короче, ЕГЭ - Подготовка</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Панель -->
+    <nav class="glass-nav">
+        <div class="nav-logo">
+            <span class="logo-icon"><img src="logo.png" class="nav-logo-img"></span>
+            <span class="logo-text">Короче, ЕГЭ</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">О преподавателе</a></li>
+            <li><a href="#features">Почему мы?</a></li>
+            <li><a href="#courses">Выбрать курс</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="nav-actions">
+            <!-- Темы -->
+            <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="YCource.html" class="btn-primary nav-btn">Купить годовой</a>
+        </div>
+    </nav>
+
+    <!-- Главный экран Hero -->
+    <header class="hero">
+        <div class="hero-content animate-on-load">
+            <h1>Подготовка к ЕГЭ<br>по русскому языку</h1>
+            <p class="subtitle">Твой путь к 90+ баллов с сильным преподавателем.<br>Без лишней воды, дисциплина, контроль и стобалльники каждый год.</p>
+            <a href="YCource.html" class="btn-primary hero-btn">Начать обучение</a>
+        </div>
+    </header>
+
+    <!-- Они уже поступили -->
+    <section class="glass-banner reveal">
+        <h2>Они уже поступили</h2>
+        <p>теперь твоя очередь</p>
+    </section>
+
+    <!-- О преподавателе -->
+    <section id="about" class="section-container">
+        <div class="glass-card teacher-card reveal">
+            <div class="teacher-image">
+                <img src="YuOrd.jpg" alt="Юлия Ордина">
+            </div>
+            <div class="teacher-info">
+                <h2>Юлия Ордина</h2>
+                <p class="role">Преподаватель русского языка</p>
+                <ul class="features-list">
+                    <li><strong>Образование:</strong> филолог, бакалавриат, магистратура СПбГУ.</li>
+                    <li><strong>Опыт:</strong> 8 лет готовлю к ЕГЭ по русскому языку.</li>
+                    <li><strong>Результат:</strong> ежегодно выпускаю стобалльников.</li>
+                    <li><strong>Личный подход:</strong> не просто веду вебинары, а участвую в проверке ваших работ.</li>
+                    <li><strong>Методика:</strong> система устных зачётов, которая не оставляет шансов «пройти мимо» знаний.</li>
+                    <li><strong>Ценности:</strong> не люблю «лить воду» на уроках, ценю ваше время, честность и вовлеченность.</li>
+                    <li><strong>Поддержка:</strong> радуюсь, когда ученики перестают бояться ошибок и уверенно отвечают на практиках.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="features" class="section-container">
+        <h2 class="section-title reveal">Что отличает Короче, ЕГЭ<br>от онлайн-школ?</h2>
+        <div class="features-grid">
+            <div class="glass-card feature-item reveal">
+                <div class="icon-circle"><i class="fa-solid fa-gears"></i></div>
+                <h3>Систематичность</h3>
+                <p>Удобное расписание, постепенное погружение, адекватная нагрузка</p>
+            </div>
+            <div class="glass-card feature-item reveal">
+                <div class="icon-circle"><i class="fa-solid fa-user-shield"></i></div>
+                <h3>Авторитетность</h3>
+                <p>Работы проверяются преподавателями и старшим экспертом ЕГЭ</p>
+            </div>
+            <div class="glass-card feature-item reveal">
+                <div class="icon-circle"><i class="fa-solid fa-chart-line"></i></div>
+                <h3>Результативность</h3>
+                <p>Все наши ученики нацелены на высокие баллы, которые и получают</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Курсы -->
+    <section id="courses" class="section-container">
+        <h2 class="section-title reveal">Выбери свой курс</h2>
+        <p class="section-subtitle reveal">Актуальные курсы по русскому языку</p>
+        <div class="courses-grid">
+            <div class="glass-card course-card reveal">
+                <span class="badge">ХИТ ВЕСНЫ</span>
+                <h3>ПРОЖАРКА</h3>
+                <p class="course-desc">твой финишный рывок</p>
+                <p class="course-text">Две недели тотальной концентрации перед ЕГЭ. Это мощный заброс знаний в кратковременную память.</p>
+                <button class="btn-primary">Познакомиться</button>
+            </div>
+            <div class="glass-card course-card reveal">
+                <span class="badge">НА КАНИКУЛАХ</span>
+                <h3>ЛЕТНЯЯ ШКОЛА</h3>
+                <p class="course-desc">фундамент на весь год</p>
+                <p class="course-text">Полтора месяца реальной работы, а не «вебинаров на фоне». Пойми, готов ли ты к моим требованиям.</p>
+                <button class="btn-primary">Идёт набор</button>
+            </div>
+            <div class="glass-card course-card reveal">
+                <span class="badge">ЭТО БАЗА</span>
+                <h3>ГОДОВОЙ КУРС</h3>
+                <p class="course-desc">глубокая подготовка с нуля</p>
+                <p class="course-text">Самый полный и продолжительный курс, включающий в себя изучение и отработку всех заданий.</p>
+                <button class="btn-primary">Набор с 30 июня</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="section-container">
+        <h2 class="section-title reveal">Отзывы учеников</h2>
+        <div class="reviews-grid">
+            <div class="glass-card review-card reveal">
+                <div class="review-header">
+                    <img src="boy.jpg" alt="Владимир">
+                    <div>
+                        <h4>Владимир</h4>
+                        <span class="score">100 баллов</span>
+                    </div>
+                </div>
+                <p>Я горжусь тем, что Вы мой преподаватель. Спасибо! Без Вас у меня не было бы сотки.</p>
+            </div>
+            <div class="glass-card review-card reveal">
+                <div class="review-header">
+                    <img src="girl1.jpg" alt="Диана">
+                    <div>
+                        <h4>Диана</h4>
+                        <span class="score">94 балла</span>
+                    </div>
+                </div>
+                <p>Всё супер, даже не знаю, что можно добавить. Курс по русскому нравился мне больше всего, особенно онлайн-практики по пятницам. Очень душевно, но без воды и лишней информации.</p>
+            </div>
+            <div class="glass-card review-card reveal">
+                <div class="review-header">
+                    <img src="girl2.jpg" alt="Алиса">
+                    <div>
+                        <h4>Алиса</h4>
+                        <span class="score">97 баллов</span>
+                    </div>
+                </div>
+                <p>Возможность всегда быть на связи с преподавателем, объяснение и структура материала, удобное расписание и, конечно же, атмосфера на вебинарах,
+в нашем чате.</p>
+            </div>
+            <div class="glass-card review-card reveal">
+                <div class="review-header">
+                    <img src="girl3.jpg" alt="Александра">
+                    <div>
+                        <h4>Александра</h4>
+                        <span class="score">100 баллов</span>
+                    </div>
+                </div>
+                <p>Для меня искренним удивлением было, что Вы готовы уделять время многочисленным вопросом в лс, индивидуальным созвонам, которые идут целый день! Очень помогала моральная поддержка, ваш настрой передавался, сразу приходило осознание, что все будет хорошо.</p>
+            </div>
+        </div>
+        <button class="btn-primary center-btn reveal">Больше отзывов</button>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="section-container contacts-section">
+        <h2 class="section-title reveal">Контакты</h2>
+        <div class="glass-card contact-card reveal">
+            <img src="YuOrd.jpg" alt="Юлия Ордина" class="contact-avatar">
+            <h3>Юлия Ордина</h3>
+            <p>Преподаватель и основатель школы "Короче, ЕГЭ"</p>
+            <a href="mailto:juliaordina10@mail.ru" class="email-link">juliaordina10@mail.ru</a>
+                <div class="social-links">
+                <a href="https://t.me/juliaordina10" target="_blank" aria-label="Telegram">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="https://max.ru/u/f9LHodD0cOIWT-w-FvUuK5FXGiGpN4n8V3udA2NEzS5WV5scSLZ6xg9R5jA" target="_blank" aria-label="MAX">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="24" height="24" fill="currentColor" aria-hidden="true"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/>
+                    </svg>
+
+                </a>
+                <a href="https://vk.me/idlalalalalalalal" target="_blank" aria-label="VK">
+                    <i class="fa-brands fa-vk"></i>
+                </a>
+                <a href="https://www.instagram.com/koroche_ege?igsh=MXRlbXpxMHBkMnkzYQ%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@koroche.ege?_r=1&_t=ZS-95VytUEy9as" target="_blank" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="glass-footer reveal">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="logo.png" alt="Короче, ЕГЭ" class="footer-logo-img">
+            </div>
+            <div class="footer-links">
+                <a href="https://docs.google.com/document/d/1R-FM4bjEtuXei8tM-N7I1fMPpnrHgQLDP484R37Oj3E/edit?usp=sharing&pli=1&authuser=0">Публичная оферта</a>
+                <a href="mailto:juliaordina10@mail.ru">juliaordina10@mail.ru</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/koroche_ege?igsh=MXRlbXpxMHBkMnkzYQ%3D%3D&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://t.me/korocheege"><i class="fa-brands fa-telegram"></i></a>
+                <a href="https://www.tiktok.com/@koroche.ege?_r=1&_t=ZS-95VytUEy9as"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+        <p class="copyright">© Все права защищены<br>ИП Ордина Юлия Сергеевна<br>
+ОГРНИП 324784700285848</p>
+
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(element => {
+            observer.observe(element);
+        });
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = themeToggleBtn.querySelector('i');
+        const currentTheme = localStorage.getItem('theme');
+
+        // Проверка старой темы при ребуте
+        if (currentTheme === 'dark') {
+            document.body.classList.add('dark-theme');
+            themeIcon.classList.remove('fa-moon');
+            themeIcon.classList.add('fa-sun');
+        }
+
+        // Проверка нажатия
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            
+            // логика кнопки смены темы
+            if (document.body.classList.contains('dark-theme')) {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
+</body>
+</html>
